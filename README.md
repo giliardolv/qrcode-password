@@ -91,6 +91,8 @@ prompt: Digite o link para gerar o QR Code:  www.exemplo.com
 prompt: Escolhe o tipo de QR Code (1- normal ou (2- terminal: 1
 ```
 
+<img src="./assets/qrcode.png" alt="Print do QR Code gerado" width="200">
+
 ```bash
 prompt: Escolha a ferramenta (1 - QRCODE ou (2 PASSWORD:  2
 Senha gerada: 9b^@2$*$
